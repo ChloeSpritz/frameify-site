@@ -165,7 +165,7 @@ a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-
   margin-top: clamp(12px, 3vw, 32px);
 }
 .hero .plate {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
   display: grid;
   place-items: center;
   background:
@@ -261,6 +261,7 @@ h3 { font-size: 17px; letter-spacing: 0.02em; }
   font-size: 18px;
   line-height: 1.45;
 }
+.body p.summary { color: var(--bone); }
 .summary strong { color: var(--orange); font-weight: 600; }
 
 .contact-card { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; }
