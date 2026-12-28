@@ -88,13 +88,13 @@ h2 { font-size: clamp(26px, 2.6vw, 36px); line-height: 1.04; }
 .soon { margin: 0; flex-basis: 100%; font-size: 15px; color: var(--muted); }
 
 .wall { min-height: 480px; overflow: hidden; }
-/* The Post is drawn to scale: 1080 wide, border 60, gutter 24. The three frames share one photograph. */
+/* The Post is drawn to scale: 1080 wide, border 60, gutter 24. Photos are by Chloe Spritz. */
 .post { position: relative; z-index: 1; container-type: inline-size; width: min(100%, 420px); margin: 0 auto; filter: drop-shadow(0 0 0.5px var(--ink)); }
 .post div { display: grid; grid-template: 1fr 1fr / 1fr 1fr; gap: 2.22cqw; padding: 5.56cqw; aspect-ratio: 3 / 4; background: #fff; border: 1px solid var(--ink); }
-.post i { display: block; background: url("dunes.jpg") 0 0 / 88.9cqw 122.2cqw; }
+.post i { display: block; background: url("podium.jpg") 50% 86% / cover; }
 .post i:nth-child(1) { grid-column: 1 / 3; }
-.post i:nth-child(2) { background-position: 0 100%; }
-.post i:nth-child(3) { background-image: url("dunes-orange.jpg"); background-position: 100% 100%; }
+.post i:nth-child(2) { background-image: url("ride.jpg"); background-position: 0 50%; }
+.post i:nth-child(3) { background-image: url("mountain.jpg"); background-position: 60% 50%; }
 
 .numeral { position: absolute; font-stretch: 112%; font-weight: 850; line-height: 0.8; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
 .wall .numeral { font-size: clamp(120px, 14vw, 210px); }
@@ -105,21 +105,20 @@ h2 { font-size: clamp(26px, 2.6vw, 36px); line-height: 1.04; }
 .feature p { margin: 14px 0 0; max-width: 26em; }
 .feature .big { position: static; font-size: clamp(84px, 8vw, 124px); }
 
-.frames { display: grid; grid-template: 74px 74px / 1fr 1fr 1fr; gap: 6px; max-width: 300px; }
-.frames i { background: url("dunes.jpg") 0 40% / 300px auto; }
+.frames { display: grid; grid-template: 122px 82px / 5fr 8fr; gap: 6px; max-width: 300px; }
+.frames i { background: url("ride.jpg") 36% 50% / cover; }
 .frames i:nth-child(1) { grid-row: span 2; }
-.frames i:nth-child(2) { grid-column: span 2; background-position: 100% 62%; }
-.frames i:nth-child(3) { background-image: url("dunes-orange.jpg"); background-position: 50% 80%; }
-.frames i:nth-child(4) { background-position: 100% 80%; }
+.frames i:nth-child(2) { background: url("podium.jpg") 50% 86% / cover; }
+.frames i:nth-child(3) { background: url("mountain.jpg") 50% 38% / cover; }
 
 .film { background: var(--ink); padding: 26px 8px; position: relative; max-width: 340px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .film::before, .film::after { content: ""; position: absolute; left: 8px; right: 8px; height: 9px; background: repeating-linear-gradient(90deg, var(--bone) 0 9px, transparent 9px 21px); }
 .film::before { top: 8px; }
 .film::after { bottom: 8px; }
-.film i { height: 100px; background: url("dunes.jpg") 0 30% / 340px auto; }
-.film i:last-child { background-position: 100% 70%; }
+.film i { height: 100px; background: url("ride.jpg") 50% 38% / cover; }
+.film i:last-child { background-image: url("mountain.jpg"); }
 
-.story { width: 96px; height: 170px; border: 1px solid var(--ink); border-radius: 12px; overflow: hidden; background: url("dunes.jpg") 70% 30% / 190px auto; display: flex; flex-direction: column; justify-content: space-between; }
+.story { width: 96px; height: 170px; border: 1px solid var(--ink); border-radius: 12px; overflow: hidden; background: url("mountain.jpg") 48% 50% / cover; display: flex; flex-direction: column; justify-content: space-between; }
 .story i { height: 24px; background: var(--orange); }
 
 .private h2 { font-size: clamp(38px, 5.4vw, 80px); line-height: 0.98; }
