@@ -1,5 +1,5 @@
-/* Frameify — one joined sheet of rounded panels: hairline ink rules between them,
-   ink showing at every corner, heavy Archivo, and orange as the only colour. */
+/* Frameify — one joined sheet of light, rounded panels on full black, heavy Archivo,
+   and orange as the only colour. Anything outside a panel sits on the black. */
 
 @font-face {
   font-family: "Archivo";
@@ -10,6 +10,7 @@
 }
 
 :root {
+  --black: #000000;
   --ink: #0e0e10;
   --bone: #f4f2ee;
   --shade: #e5e2dc;
@@ -21,14 +22,14 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { background: var(--bone); color-scheme: light; scroll-behavior: smooth; }
+html { background: var(--black); color-scheme: light; scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: "Archivo", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   font-size: 17px;
   line-height: 1.5;
   color: var(--ink);
-  background: var(--bone);
+  background: var(--black);
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
@@ -42,26 +43,30 @@ h2 { font-size: clamp(26px, 2.6vw, 36px); line-height: 1.04; }
 
 /* ---------- Header and footer ---------- */
 
-.masthead { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; }
+.masthead { color: var(--bone); display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; }
 .masthead .logo img { height: 38px; width: auto; display: block; }
 .masthead nav { display: flex; align-items: center; gap: clamp(4px, 2vw, 20px); font-size: 15px; font-weight: 550; }
 .masthead nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; text-decoration: none; }
 .masthead nav a:hover, .masthead nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
-.masthead nav .pill { padding: 0 20px; }
+.masthead nav .pill { padding: 0 20px; background: var(--bone); color: var(--ink); }
 
-.colophon { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding: 28px 0 40px; font-size: 14px; color: var(--muted); }
+.colophon { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding: 28px 0 40px; font-size: 14px; color: #a6a6a8; }
 .colophon nav { display: flex; gap: 20px; }
 
 /* ---------- The sheet: panels joined by hairlines ---------- */
 
-.sheet { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; padding: 1px; background: var(--ink); }
+.sheet { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: var(--black); }
 .panel { position: relative; grid-column: span 6; min-width: 0; padding: var(--pad); border-radius: var(--radius); background-color: var(--bone); }
 .shade { background-color: var(--shade); }
-.ink { background-color: var(--ink); color: var(--bone); }
+.black { background-color: var(--black); color: var(--bone); }
 /* Texture sits behind the panel and fades out where its text is, so text stays readable. */
 .speckle, .lines { isolation: isolate; }
 .speckle::before, .lines::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: url("speckle.svg"); }
-.lines::before { background: url("speckle.svg"), url("grid.svg") 0 0 / 100% 100%; }
+.lines::before { background: url("speckle.svg"), 
+    linear-gradient(var(--ink) 1px, transparent 1px) 0 0 / var(--cell) var(--cell),
+    linear-gradient(90deg, var(--ink) 1px, transparent 1px) 0 0 / var(--cell) var(--cell); }
+/* A true square grid: every cell is the same size and every line is straight. */
+.lines { --cell: 40px; }
 .feature.speckle::before, .feature.lines::before { mask-image: linear-gradient(#000 46%, transparent 60%); }
 .contact.speckle::before { mask-image: linear-gradient(transparent 62%, #000 78%); }
 
