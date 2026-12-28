@@ -12,10 +12,12 @@ Plain HTML and CSS, no build step. GitHub Pages serves the `main` branch root.
 | Privacy policy | https://chloespritz.github.io/frameify-site/privacy/ |
 | Support | https://chloespritz.github.io/frameify-site/support/ |
 
-The look follows the app: every card is a print with a white border on
-luster paper (`.print` and `.plate` in `assets/site.css`). Brand colours and
-the logo come from the app's logo files: ink `#0E0E10`, bone `#F4F2EE`,
-orange `#FF5A36`. The font is Archivo (SIL Open Font License, `assets/fonts/OFL.txt`),
+The look is one joined sheet of rounded panels (`.sheet` and `.panel` in
+`assets/site.css`): hairline ink rules between them, ink at the corners, heavy
+Archivo headlines, black and white photography and orange as the only colour.
+Colours are ink `#0E0E10`, bone `#F4F2EE` and orange `#FF5A36`; text on orange
+is ink. `dunes.jpg` and `dunes-orange.jpg` are generated placeholders to swap
+for real photographs. The font is Archivo (SIL Open Font License, `assets/fonts/OFL.txt`),
 served from the site so no visitor data goes to a font service.
 
 The privacy policy matches the app's privacy manifest (no data collected,
