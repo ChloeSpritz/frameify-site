@@ -16,8 +16,9 @@ The look is one joined sheet of rounded panels (`.sheet` and `.panel` in
 `assets/site.css`): light cards joined by hairlines on full black, heavy
 Archivo headlines, and orange as the only colour outside the photographs.
 Colours are black `#000000` behind the panels, ink `#0E0E10`, bone `#F4F2EE` and orange `#FF5A36`; text on orange
-is ink. The photographs (`podium.jpg`, `ride.jpg`, `mountain.jpg`) are
-Chloe Spritz's, resized for the web without their metadata. The font is Archivo (SIL Open Font License, `assets/fonts/OFL.txt`),
+is ink. The photographs (`helmet.jpg`, `shadow.jpg`, `stairs.jpg`, `sunset.jpg`) are
+Chloe Spritz's, resized for the web without their metadata. The two
+`-slide.jpg` files also went through the app's Slide 100 film and Silver 3200 grain. The font is Archivo (SIL Open Font License, `assets/fonts/OFL.txt`),
 served from the site so no visitor data goes to a font service.
 
 The privacy policy matches the app's privacy manifest (no data collected,
